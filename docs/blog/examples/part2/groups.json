@@ -1,0 +1,18 @@
+[
+  {
+    "id": "contestants",
+    "name": "Contestants",
+    "hidden": false,
+    "sortorder": 0,
+    "color": "#e8f5e9",
+    "allow_self_registration": false
+  },
+  {
+    "id": "guests",
+    "name": "Guests",
+    "hidden": false,
+    "sortorder": 1,
+    "color": "#fff3e0",
+    "allow_self_registration": false
+  }
+]

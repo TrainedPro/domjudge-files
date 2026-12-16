@@ -1,0 +1,6 @@
+# Derived from Hassaan's hello/ example (author System, source Demo, cc0).
+# Legacy (pre 2025-09) form: no problem_format_version line.
+name: Hello Exact
+validator_flags: case_sensitive space_change_sensitive
+limits:
+  memory: 256

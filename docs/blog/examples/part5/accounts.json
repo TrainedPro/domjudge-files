@@ -1,0 +1,7 @@
+[
+  {"type": "team",    "username": "p5alpha",   "name": "Team Alpha",     "team_id": "p5alpha"},
+  {"type": "team",    "username": "p5beta",    "name": "Team Beta",      "team_id": "p5beta"},
+  {"type": "team",    "username": "p5gamma",   "name": "Team Gamma",     "team_id": "p5gamma"},
+  {"type": "team",    "username": "p5delta",   "name": "Team Delta",     "team_id": "p5delta"},
+  {"type": "balloon", "username": "p5balloon", "name": "Balloon Runner"}
+]

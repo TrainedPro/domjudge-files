@@ -1,0 +1,4 @@
+name: Circle Area
+validator_flags: float_tolerance 1e-6
+limits:
+  memory: 256

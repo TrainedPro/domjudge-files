@@ -1,0 +1,4 @@
+name: Any Pair
+validation: custom
+limits:
+  memory: 256

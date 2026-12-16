@@ -1,0 +1,10 @@
+- id: greeting
+  label: A
+  name: Greeting
+  color: "#32cd32"
+  time_limit: 2
+- id: sum-two
+  label: B
+  name: Sum of Two
+  color: "#1e90ff"
+  time_limit: 1

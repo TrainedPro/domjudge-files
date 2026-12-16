@@ -1,0 +1,6 @@
+[
+  {"id": "p5alpha", "icpc_id": "5001", "label": "P1", "group_ids": ["participants"], "name": "Team Alpha", "location": {"description": "Lab 1, PC 01"}},
+  {"id": "p5beta",  "icpc_id": "5002", "label": "P2", "group_ids": ["participants"], "name": "Team Beta",  "location": {"description": "Lab 1, PC 02"}},
+  {"id": "p5gamma", "icpc_id": "5003", "label": "P3", "group_ids": ["participants"], "name": "Team Gamma", "location": {"description": "Lab 1, PC 03"}},
+  {"id": "p5delta", "icpc_id": "5004", "label": "P4", "group_ids": ["participants"], "name": "Team Delta", "location": {"description": "Lab 1, PC 04"}}
+]

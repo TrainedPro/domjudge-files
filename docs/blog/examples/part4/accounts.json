@@ -1,0 +1,26 @@
+[
+  {
+    "type": "team",
+    "username": "hassaananwar",
+    "name": "Hassaan Anwar (22P-9160)",
+    "team_id": "protrainers"
+  },
+  {
+    "type": "team",
+    "username": "studenta",
+    "name": "Student A",
+    "team_id": "redcoders"
+  },
+  {
+    "type": "team",
+    "username": "studentb",
+    "name": "Student B",
+    "team_id": "redcoders"
+  },
+  {
+    "type": "team",
+    "username": "studentc",
+    "name": "Student C",
+    "team_id": "redcoders"
+  }
+]

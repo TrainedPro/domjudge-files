@@ -1,0 +1,9 @@
+[
+  {"type": "team",    "username": "hassaananwar", "name": "Hassaan Anwar (22P-9160)", "team_id": "protrainers"},
+  {"type": "team",    "username": "studenta",     "name": "Student A", "team_id": "redcoders"},
+  {"type": "team",    "username": "studentb",     "name": "Student B", "team_id": "redcoders"},
+  {"type": "team",    "username": "studentc",     "name": "Student C", "team_id": "redcoders"},
+  {"type": "judge",   "username": "judgea",       "name": "Judge A"},
+  {"type": "balloon", "username": "balloona",     "name": "Balloon Runner A"},
+  {"type": "api_reader", "username": "scorereader", "name": "Scoreboard Reader"}
+]

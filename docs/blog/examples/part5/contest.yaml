@@ -1,0 +1,13 @@
+id: part5
+name: Part 5 Contest Day
+# domjudge.sh demo contest-day replaces this with "one minute ago".
+start-time: "2027-01-23T10:00:00+05:00"
+duration: "2:00:00"
+# No freeze here: the run freezes the scoreboard by hand with "Freeze now".
+# penalty-time is not a contest setting in DOMjudge 9: importing it changes
+# the global "penalty_time" configuration value (see the post).
+penalty-time: 20
+medals:
+  gold: 1
+  silver: 1
+  bronze: 1

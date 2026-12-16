@@ -1,0 +1,22 @@
+# hello-exact is not listed: it gets its label (A), colour and time limit
+# from its own domjudge-problem.ini.
+- id: circle-area
+  label: B
+  name: Circle Area
+  color: "#32cd32"
+  time_limit: 1
+- id: any-pair
+  label: C
+  name: Any Pair
+  color: "#ff8c00"
+  time_limit: 1
+- id: guess
+  label: D
+  name: Guess the Number
+  color: "#8a2be2"
+  time_limit: 2
+- id: big-sum
+  label: E
+  name: Big Sum
+  color: "#dc143c"
+  time_limit: 1

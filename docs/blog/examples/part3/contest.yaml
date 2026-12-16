@@ -1,0 +1,8 @@
+id: part3
+name: Part 3 Problem Lab
+# domjudge.sh demo problems replaces this with "one minute ago", so the jury
+# solutions are judged straight away.
+start-time: "2027-01-16T10:00:00+05:00"
+duration: "5:00:00"
+scoreboard-freeze-duration: "0:00:00"
+penalty-time: 20

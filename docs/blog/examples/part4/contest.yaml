@@ -1,0 +1,6 @@
+id: practice
+name: ProTrainers Practice Round
+start-time: "2027-01-16T10:00:00+05:00"
+duration: "5:00:00"
+scoreboard-freeze-duration: "1:00:00"
+penalty-time: 20

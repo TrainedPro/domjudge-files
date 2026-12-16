@@ -1,0 +1,6 @@
+name: Best Study Block
+source: Example problem for this guide
+author: Hassaan Anwar
+validation: default
+limits:
+  memory: 256

@@ -1,0 +1,8 @@
+id: part2
+name: Part 2 People Lab
+# domjudge.sh demo people replaces this with "one minute ago", so team accounts
+# see the contest straight away.
+start-time: "2027-01-16T10:00:00+05:00"
+duration: "5:00:00"
+scoreboard-freeze-duration: "0:00:00"
+penalty-time: 20

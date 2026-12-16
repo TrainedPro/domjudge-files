@@ -1,0 +1,21 @@
+[
+  {
+    "id": "protrainers",
+    "label": "R1",
+    "group_ids": ["contestants"],
+    "name": "ProTrainers",
+    "display_name": "ProTrainers",
+    "organization_id": "NUCES",
+    "members": "Hassaan Anwar (22P-9160)",
+    "location": {"description": "Lab 3, row 1"}
+  },
+  {
+    "id": "redcoders",
+    "label": "R2",
+    "group_ids": ["contestants"],
+    "name": "Red Coders",
+    "organization_id": "NUCES",
+    "members": "Student A, Student B, Student C",
+    "location": {"description": "Lab 3, row 2"}
+  }
+]
